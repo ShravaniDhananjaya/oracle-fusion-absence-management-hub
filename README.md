@@ -95,7 +95,7 @@ Do not publish unverified statutory entitlement figures as confirmed legal requi
 
 ## 4. Global Absence Management Framework
 
-  ** 4.1 Annual Leave (AL)**
+  ### 4.1 Annual Leave (AL)
 
 Annual Leave is the regular leave entitlement associated with an employee's employment arrangement.
 
@@ -116,7 +116,7 @@ Key design parameters:
 The Annual Leave policy is generally designed around the applicable legal employer, employment terms and country requirements.
 
 
-   **4.2 Rest & Recuperation (R&R)**
+   ### 4.2 Rest & Recuperation (R&R)
 
 R&R is a location-based employee benefit that may be applicable to eligible assignments or designated work locations.
 
@@ -135,7 +135,7 @@ Key parameters:
 R&R Leave and R&R Ticket should be documented as separate business components. A travel ticket is not automatically an absence transaction.
 
 
-   **4.3 Local Hires**
+   ### 4.3 Local Hires
 
 Local hires are employees hired under the relevant local employment arrangement.
 
@@ -151,7 +151,7 @@ Validation considerations:
 - Probation and eligibility.
 
 
-   **4.4 Expatriates**
+   ###  4.4 Expatriates
 
 Expatriates may work in a country different from their original or home employment location.
 
@@ -170,14 +170,14 @@ Validation considerations:
 - Assignment agreement.
 
 
-   **4.5 Global Temporary Assignment**
+   ### 4.5 Global Temporary Assignment
 
 A temporary assignment involves an employee working in another country or location for a defined period.
 
 The organization must establish whether home-country employment and accrual continue, whether host-location benefits apply and how the assignment affects absence eligibility.
 
 
-  ** 4.6 Global Transfer**
+  ### 4.6 Global Transfer
 
 A global transfer may involve a change in legal employer and employment arrangement.
 
@@ -222,9 +222,9 @@ The following components form the core configuration framework.
 Configuration must be validated against the relevant Oracle Fusion release and environment.
 
 
-  ## 6. Accrual and Balance Calculation Framework
+## 6. Accrual and Balance Calculation Framework
 
-   **6.1 Closing Balance**
+   ### 6.1 Closing Balance
 
 The basic balance reconciliation formula is:
 
@@ -241,7 +241,7 @@ Example:
 | Closing Balance | 10.50 |
 
    
-   **6.2 Periodic Accrual**
+   ### 6.2 Periodic Accrual
 
 Example using 30 days of annual entitlement and a 365-day calculation basis:
 
@@ -254,7 +254,7 @@ Daily Accrual = 30 / 365
 Actual Oracle results depend on configured accrual frequency, calculation rules, rounding and plan design.
 
   
-   **6.3 Proration**
+   ### 6.3 Proration
 
 Prorated Entitlement = Annual Entitlement / Annual Day Basis × Eligible Days
 
@@ -265,7 +265,7 @@ Example:
 Validate the eligible-day counting method, effective dates, leap-year handling and policy rounding.
 
   
-   **6.4 Calendar Year and Financial Year**
+   ### 6.4 Calendar Year and Financial Year
 
 Standard annual leave plans may operate from January 1 to December 31.
 
@@ -278,7 +278,7 @@ These requirements must be documented independently and configured according to 
 
 Daily validation is required to ensure employee leave balances and transactions are correct.
 
-   Daily validation checklist
+   ### Daily validation checklist
 
 - Extract current employee balances.
 - Verify historical balances.
@@ -295,7 +295,7 @@ Daily validation is required to ensure employee leave balances and transactions 
 - Reconcile the calculated balance against Oracle Fusion.
 - Document discrepancies and resolutions.
 
-   Exception categories
+   ### Exception categories
 
 | Exception | Investigation |
 |---|---|
@@ -315,7 +315,7 @@ Corrections must be performed only after verifying the business requirement and 
 
 The repository includes a ticket analysis framework to identify recurring absence management issues.
 
-Suggested ticket categories:
+    ### Suggested ticket categories:
 
 - Annual Leave balance.
 - Accrual calculation.
@@ -332,7 +332,7 @@ Suggested ticket categories:
 - Approval workflow.
 - Employee self-service.
 
-   **Monthly ticket analysis**
+       ### Monthly ticket analysis
 
 Track:
 
@@ -464,4 +464,4 @@ No confidential client information, employee personal information or production 
 
 
 
-**Understand the policy. Design the configuration. Validate the calculation. Improve the process.**
+## Understand the policy. Design the configuration. Validate the calculation. Improve the process.
