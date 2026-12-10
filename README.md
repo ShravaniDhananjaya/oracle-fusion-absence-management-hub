@@ -7,7 +7,7 @@
 [![Status](https://img.shields.io/badge/Project-Active-success)]( )
 [![Contributions](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](CONTRIBUTING.md)
 
-Welcome to the Oracle Fusion Absence Management Hub, an open knowledge repository dedicated to understanding, designing, configuring, implementing, validating and supporting Oracle Fusion Cloud HCM Absence Management.
+## Welcome to the Oracle Fusion Absence Management Hub, an open knowledge repository dedicated to understanding, designing, configuring, implementing, validating and supporting Oracle Fusion Cloud HCM Absence Management.
 
 This repository provides a structured functional and technical knowledge base for consultants, HR professionals, implementation teams, support analysts, testers and Oracle Fusion learners working with global absence management requirements.
 
@@ -15,7 +15,7 @@ The objective is to connect business requirements with Oracle Fusion configurati
 
 
 
- ** 1. Project Vision**
+## 1. Project Vision
 
 Global organizations operate across multiple countries, legal entities, business units and employee categories.
 
@@ -38,7 +38,7 @@ It requires an integrated approach covering:
 This repository aims to create a reusable reference framework for these business and technical requirements.
 
 
- ** 2. Project Objectives**
+## 2. Project Objectives
 
 1. Document global absence management business processes.
 2. Understand country-specific absence policy requirements.
@@ -54,7 +54,7 @@ This repository aims to create a reusable reference framework for these business
 12. Maintain quarterly Oracle Fusion release documentation.
 
 
-  **3. Global Country Coverage**
+  ## 3. Global Country Coverage
 
 The repository covers the following countries as an initial functional scope.
 
@@ -93,7 +93,7 @@ For each country, contributors should document:
 Do not publish unverified statutory entitlement figures as confirmed legal requirements.
 
 
-  **4. Global Absence Management Framework**
+## 4. Global Absence Management Framework
 
   ** 4.1 Annual Leave (AL)**
 
@@ -196,7 +196,7 @@ Important validation points:
 A three-month assignment threshold may be documented as an organization-specific rule where formally approved.
 
 
-  **5. Oracle Fusion Absence Management Configuration**
+## 5. Oracle Fusion Absence Management Configuration
 
 The following components form the core configuration framework.
 
@@ -222,7 +222,7 @@ The following components form the core configuration framework.
 Configuration must be validated against the relevant Oracle Fusion release and environment.
 
 
-  **6. Accrual and Balance Calculation Framework**
+  ## 6. Accrual and Balance Calculation Framework
 
    **6.1 Closing Balance**
 
@@ -274,7 +274,7 @@ Some departments may require an April 1 to March 31 financial-year reporting or 
 These requirements must be documented independently and configured according to the approved business policy.
 
 
-  **7. Daily Absence Validation Framework**
+##  7. Daily Absence Validation Framework
 
 Daily validation is required to ensure employee leave balances and transactions are correct.
 
@@ -311,7 +311,7 @@ Daily validation is required to ensure employee leave balances and transactions 
 Corrections must be performed only after verifying the business requirement and approved authorization.
 
 
-  **8. Absence Ticket Management and Analytics**
+## 8. Absence Ticket Management and Analytics
 
 The repository includes a ticket analysis framework to identify recurring absence management issues.
 
@@ -350,7 +350,7 @@ Track:
 The objective is to identify trends and reduce recurring support incidents.
 
 
- ** 9. Business Requirement Documents (BRDs)**
+## 9. Business Requirement Documents (BRDs)
 
 Every new absence requirement should be documented before configuration.
 
@@ -378,7 +378,7 @@ Recommended BRD sections:
 20. Business approval.
 
 
- ** 10. Testing Framework**
+##  10. Testing Framework
 
 The repository supports:
 
@@ -413,8 +413,7 @@ Each test case should include:
 - Defect reference.
 
 
-
-  **11. Contribution Guidelines**
+## 11. Contribution Guidelines
 
 Contributions from Oracle Fusion consultants, HR professionals, testers and technical specialists are welcome.
 
@@ -451,7 +450,7 @@ Every country profile should include:
 - Last verified date.
 
 
-   **12. Knowledge and Compliance Disclaimer**
+## 12. Knowledge and Compliance Disclaimer
 
 This repository is an educational and professional knowledge-sharing resource.
 
